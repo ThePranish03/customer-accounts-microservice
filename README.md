@@ -37,9 +37,7 @@ curl http://localhost:5000/accounts
 
 ```bash
 flake8 service.py tests
-nosetests -v
-coverage run -m nose
-coverage report
+python -m unittest discover -s tests -v
 pylint service.py
 ```
 
